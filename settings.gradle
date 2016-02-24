@@ -1,1 +1,2 @@
-include ':core', ':sample', ':commons'
+include ':material-dialogs-core', ':sample', ':commons'
+project(':material-dialogs-core').projectDir = new File(rootDir, 'core')
